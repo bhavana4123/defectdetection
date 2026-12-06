@@ -39,7 +39,7 @@ Threshold optimization (sweep for recall = 1.0 / 0.97)
 Submission
 ```
 
-### Key EDA finding
+### EDA finding
 
 Alpha defects occur when furnace exit temperature (`X13`) spikes **while** rolling force/speed metrics (`X34`–`X38`) drop simultaneously — consistent with the physical intuition that insufficient rolling pressure at elevated temperature leaves the alpha phase un-transformed. The engineered feature `temp_force_ratio = X13 / (X35/1e6 + 1)` gives the strongest single-feature separation (~20x between classes).
 
